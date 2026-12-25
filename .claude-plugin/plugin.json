@@ -1,0 +1,18 @@
+{
+  "name": "admiral-ads",
+  "displayName": "Admiral Ads",
+  "version": "0.1.0",
+  "description": "Ask Claude about your own Google Ads or Meta ad account: what the week cost, which searches took money and brought nobody, and whether a campaign is ready for more budget. Suggestions wait in Admiral until you approve them. One skill also works without an account, from a search terms export.",
+  "author": {
+    "name": "Admiral",
+    "email": "support@meetadmiral.com",
+    "url": "https://meetadmiral.com"
+  },
+  "homepage": "https://meetadmiral.com",
+  "license": "MIT",
+  "keywords": ["google-ads", "meta-ads", "search-terms", "negative-keywords", "ppc", "marketing", "advertising"],
+  "privacyPolicyUrl": "https://meetadmiral.com/privacy",
+  "termsOfServiceUrl": "https://meetadmiral.com/terms",
+  "documentationUrl": "https://meetadmiral.com/connect",
+  "supportUrl": "https://meetadmiral.com/talk"
+}

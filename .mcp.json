@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "admiral": {
+      "type": "http",
+      "url": "https://api.meetadmiral.com/mcp"
+    }
+  }
+}

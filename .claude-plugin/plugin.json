@@ -9,6 +9,7 @@
     "url": "https://meetadmiral.com"
   },
   "homepage": "https://meetadmiral.com",
+  "icon": "./logo.png",
   "license": "MIT",
   "keywords": ["google-ads", "meta-ads", "search-terms", "negative-keywords", "ppc", "marketing", "advertising"],
   "privacyPolicyUrl": "https://meetadmiral.com/privacy",
